@@ -10,48 +10,48 @@
   "referenced_but_not_committed": [],
   "referenced_by_page": {
     "islands/GainsCalculator.js": [
-      "/calculators/capital-gains-tax-calculator/",
-      "/calculators/crypto-tax-calculator/"
+      "https://xyzaccounting.com.au/calculators/capital-gains-tax-calculator/",
+      "https://xyzaccounting.com.au/calculators/crypto-tax-calculator/"
     ],
     "islands/GstCalculator.js": [
-      "/calculators/gst-calculator/"
+      "https://xyzaccounting.com.au/calculators/gst-calculator/"
     ],
     "islands/HelpCalculator.js": [
-      "/calculators/help-hecs-repayment-calculator/"
+      "https://xyzaccounting.com.au/calculators/help-hecs-repayment-calculator/"
     ],
     "islands/MedicareCalculator.js": [
-      "/calculators/medicare-levy-calculator/"
+      "https://xyzaccounting.com.au/calculators/medicare-levy-calculator/"
     ],
     "islands/PaygCalculator.js": [
-      "/calculators/payg-withholding-calculator/"
+      "https://xyzaccounting.com.au/calculators/payg-withholding-calculator/"
     ],
     "islands/RefundCalculator.js": [
-      "/tax-refund-calculator/",
-      "/tax-tips/do-i-need-to-lodge-a-tax-return/",
-      "/tax-tips/how-to-lodge-a-tax-return/",
-      "/tax-tips/tax-deductions-for-doctors/",
-      "/tax-tips/tax-deductions-for-nurses/",
-      "/tax-tips/tax-deductions-for-property-investors/",
-      "/tax-tips/tax-deductions-for-sole-traders/",
-      "/tax-tips/tax-deductions-for-students/",
-      "/tax-tips/tax-deductions-for-teachers/",
-      "/tax-tips/tax-deductions-for-tradies/",
-      "/tax-tips/what-can-i-claim-without-receipts/",
-      "/tax-tips/what-can-i-claim/",
-      "/tax-tips/working-from-home/"
+      "https://xyzaccounting.com.au/tax-refund-calculator/",
+      "https://xyzaccounting.com.au/tax-tips/do-i-need-to-lodge-a-tax-return/",
+      "https://xyzaccounting.com.au/tax-tips/how-to-lodge-a-tax-return/",
+      "https://xyzaccounting.com.au/tax-tips/tax-deductions-for-doctors/",
+      "https://xyzaccounting.com.au/tax-tips/tax-deductions-for-nurses/",
+      "https://xyzaccounting.com.au/tax-tips/tax-deductions-for-property-investors/",
+      "https://xyzaccounting.com.au/tax-tips/tax-deductions-for-sole-traders/",
+      "https://xyzaccounting.com.au/tax-tips/tax-deductions-for-students/",
+      "https://xyzaccounting.com.au/tax-tips/tax-deductions-for-teachers/",
+      "https://xyzaccounting.com.au/tax-tips/tax-deductions-for-tradies/",
+      "https://xyzaccounting.com.au/tax-tips/what-can-i-claim-without-receipts/",
+      "https://xyzaccounting.com.au/tax-tips/what-can-i-claim/",
+      "https://xyzaccounting.com.au/tax-tips/working-from-home/"
     ],
     "islands/RentalCalculator.js": [
-      "/calculators/rental-property-tax-calculator/"
+      "https://xyzaccounting.com.au/calculators/rental-property-tax-calculator/"
     ],
     "islands/SalarySacrificeCalculator.js": [
-      "/calculators/salary-sacrifice-calculator/"
+      "https://xyzaccounting.com.au/calculators/salary-sacrifice-calculator/"
     ],
     "islands/SoleTraderCalculator.js": [
-      "/calculators/sole-trader-tax-calculator/"
+      "https://xyzaccounting.com.au/calculators/sole-trader-tax-calculator/"
     ],
     "islands/TaxCalculator.js": [
-      "/tax-calculator/",
-      "/tax-tips/standard-deduction-1000/"
+      "https://xyzaccounting.com.au/tax-calculator/",
+      "https://xyzaccounting.com.au/tax-tips/standard-deduction-1000/"
     ]
   }
 }
